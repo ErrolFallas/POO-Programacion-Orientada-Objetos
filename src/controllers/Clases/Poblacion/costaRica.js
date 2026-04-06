@@ -5,12 +5,20 @@ class costarricense {
         this.comida=comida
         this.apellido=apellido
     }
+    saludar(){
+        console.log("Hola soy " + this.nombre + " "+ this.apellido);
+        
+    }
+
+    presentacion(){
+        console.log("Tengo " + this.edad + " años");
+    }
 
     fraseCaracteristica() {
-        console.log("Pura Vida");
+        console.log("Frase más usada: " + " Pura Vida");
     }
     comidaFavorita() {
-        console.log("Su comida favorita es "+ this.comida);
+        console.log("Mi comida favorita es "+ this.comida);
 
     }
 }
